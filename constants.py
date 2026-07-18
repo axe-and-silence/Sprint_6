@@ -12,5 +12,7 @@ class Constants:
     courier_comment_2  = 'Battle on, XENA!'
     
     base_url = "https://qa-scooter.education-services.ru/"
+
+    
     
 
